@@ -50,7 +50,7 @@ Building high-performance, scalable systems and innovative AI solutions.
 
 - 📧 Email: [ashishsingh5579@gmail.com](mailto:ashishsingh5579@gmail.com)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/codewithashish14/)
-- 💻 [LeetCode](https://leetcode.com/u/codewithashish14/)
+- 💻 [LeetCode](https://leetcode.com/u/ashishsingh5579/)
 - 🌐 [Portfolio](https://codewithashish14.github.io/Portfolio/)
 - 💻 [GitHub](https://github.com/Codewithashish14)
 
