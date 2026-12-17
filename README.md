@@ -17,23 +17,12 @@ Building high-performance, scalable systems and innovative AI solutions.
 
 ## 💡 Featured Projects
 
-- [Portfolio 2.0](https://github.com/Codewithashish14/Portfolio-2.0)  
-  A modern, responsive React portfolio with lazy-loaded sections and an offline chatbot.
-
-- [Event Platform](https://github.com/Codewithashish14/Event-Platform)  
-  Full-stack event management and registration platform with landing page builder and admin dashboard.
-
-- [Agrifather](https://github.com/Codewithashish14/Agrifather)  
-  AI-powered agricultural assistant designed to help farmers access useful insights and guidance.
-
-- [Agent Evaluator](https://github.com/Codewithashish14/Agent-Evaluator)  
-  Multi-tenant Next.js platform for monitoring, evaluating, and analyzing AI agent performance.
-
-- [iGamesTech](https://github.com/Codewithashish14/iGamesTech)  
-  Full-stack MERN gaming platform with game discovery, backend APIs, and newsletter functionality.
-
-- [Social Spark](https://github.com/Codewithashish14/Social-Spark)  
-  Full-stack social media app with authentication, image posts, likes, comments, and a public feed.
+- [QR-Code-Generator](https://github.com/Codewithashish14/QR-Code-Generator)
+- [SENSAI-AI-CAREER-COACH](https://github.com/Codewithashish14/SENSAI-AI-CAREER-COACH)
+- [QuickAI](https://github.com/Codewithashish14/QuickAI)
+- [Salesforce-Profile](https://github.com/Codewithashish14/Salesforce-Profile)
+- [CelebCraft](https://github.com/Codewithashish14/CelebCraft)
+- [Event-Platform](https://github.com/Codewithashish14/Event-Platform)
 
 ---
 
