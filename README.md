@@ -17,32 +17,29 @@ Building high-performance, scalable systems and innovative AI solutions.
 
 ## 💡 Featured Projects
 
-- [Portfolio](https://github.com/Codewithashish14/Portfolio)  
-  My personal portfolio website showcasing skills, experience, and projects.
+- [Portfolio 2.0](https://github.com/Codewithashish14/Portfolio-2.0)  
+  A modern, responsive React portfolio with lazy-loaded sections and an offline chatbot.
 
-- [SENSAI-AI-CAREER-COACH](https://github.com/Codewithashish14/SENSAI-AI-CAREER-COACH)  
-  AI-powered career guidance platform: resume generator, mock interview simulator, and skill gap analysis.
+- [Event Platform](https://github.com/Codewithashish14/Event-Platform)  
+  Full-stack event management and registration platform with landing page builder and admin dashboard.
 
-- [Spotify-Clone](https://github.com/Codewithashish14/Spotify-Clone)  
-  A Spotify-inspired music streaming web app UI.
+- [Agrifather](https://github.com/Codewithashish14/Agrifather)  
+  AI-powered agricultural assistant designed to help farmers access useful insights and guidance.
 
-- [QuickAI](https://github.com/Codewithashish14/QuickAI)  
-  Full-stack AI SaaS app: blog title generation, image generation, background removal, resume analysis.
+- [Agent Evaluator](https://github.com/Codewithashish14/Agent-Evaluator)  
+  Multi-tenant Next.js platform for monitoring, evaluating, and analyzing AI agent performance.
 
-- [Netflix-Clone](https://github.com/Codewithashish14/Netflix-Clone)  
-  Frontend replica of Netflix with dynamic carousels and immersive UI.
+- [iGamesTech](https://github.com/Codewithashish14/iGamesTech)  
+  Full-stack MERN gaming platform with game discovery, backend APIs, and newsletter functionality.
 
-- [QR-Code-Generator](https://github.com/Codewithashish14/QR-Code-Generator)  
-  Simple web app for generating QR codes.
-
-- [iTask---Your-Task-Planner](https://github.com/Codewithashish14/iTask---Your-Task-Planner)  
-  Task planner application for productivity.
+- [Social Spark](https://github.com/Codewithashish14/Social-Spark)  
+  Full-stack social media app with authentication, image posts, likes, comments, and a public feed.
 
 ---
 
 ## 🛠️ Skills & Tools
 
-- **Languages:** Python, C++, JavaScript
+- **Languages:** Python, C++, JavaScript, TypeScript
 - **Web:** React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, CSS, HTML
 - **AI/ML:** TensorFlow, Deep Learning, NLP, Transformers
 - **Other:** Git, GitHub, REST APIs, System Design, Distributed Computing
@@ -53,6 +50,7 @@ Building high-performance, scalable systems and innovative AI solutions.
 
 - 📧 Email: [ashishsingh5579@gmail.com](mailto:ashishsingh5579@gmail.com)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/codewithashish14/)
+- 💻 [LeetCode](https://leetcode.com/u/codewithashish14/)
 - 🌐 [Portfolio](https://codewithashish14.github.io/Portfolio/)
 - 💻 [GitHub](https://github.com/Codewithashish14)
 
@@ -67,5 +65,5 @@ Building high-performance, scalable systems and innovative AI solutions.
 ---
 
 <!--
-✨ Thanks for visiting! Let’s connect and build something amazing. 
+✨ Thanks for visiting! Let’s connect and build something amazing.
 -->
